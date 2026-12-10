@@ -917,7 +917,7 @@ dialog,dialog:focus,dialog:focus-visible,.step-dialog,.step-dialog:focus,.step-d
         <div class="battle-menu-split"><button id="menuCpuBtn" class="app-menu-btn main" type="button"><b>⚔️ CPU対戦</b><small>通常バトル</small></button><button id="menuBossBtn" class="app-menu-btn boss-main" type="button"><b>☠️ ボスバトル</b><small>専用ボスに挑戦</small></button></div>
         <button id="menuOnlineBtn" class="app-menu-btn" type="button"><b>🌐 通信対戦</b><small>6桁の部屋番号で友達と対戦</small></button>
         <button id="menuSpecialBtn" class="app-menu-btn" type="button"><b>🌀 特殊バトル</b><small>下剋上 / ミラーマッチ</small></button>
-        <button id="menuCatalogBtn" class="app-menu-btn" type="button"><b>📚 カード図鑑</b><small>C001〜C770を閲覧・テスト</small></button>
+        <button id="menuCatalogBtn" class="app-menu-btn" type="button"><b>📚 カード図鑑</b><small>C001〜C780を閲覧・テスト</small></button>
         <button id="menuGuideBtn" class="app-menu-btn" type="button"><b>📖 遊び方 / 効果一覧</b><small>基本の流れと効果用語を確認</small></button>
         <button id="menuSettingsBtn" class="app-menu-btn" type="button"><b>⚙️ 設定</b><small>音量・振動・演出テンポ</small></button>
       </nav>
@@ -946,7 +946,7 @@ dialog,dialog:focus,dialog:focus-visible,.step-dialog,.step-dialog:focus,.step-d
       <button id="rulesBtn" class="ghost">基本ルール</button>
       <div class="catalog-panel">
         <h3>📚 カード図鑑</h3>
-        <p>C001〜C770を横3列で一覧表示。番号帯・カード番号・キャラ名で検索し、詳細確認やカードテストができます。</p>
+        <p>C001〜C780を横3列で一覧表示。番号帯・カード番号・キャラ名で検索し、詳細確認やカードテストができます。</p>
         <button id="catalogOpenBtn" type="button" class="catalog-open">カード図鑑を開く</button>
       </div>
       <div class="home-tools">
@@ -985,7 +985,7 @@ dialog,dialog:focus,dialog:focus-visible,.step-dialog,.step-dialog:focus,.step-d
         <div id="auditDetail" class="audit-detail">カード台帳・重複・段階処理・ダメージ計算などを確認します。</div>
         <div class="audit-actions"><button id="auditBtn" type="button">今すぐ再監査</button></div>
       </div>
-      <p class="build-note">C001〜C770を収録。毎試合770枚からランダム100枚だけを採用し、あなた50枚・CPU50枚へ重複なしで配布。</p>
+      <p class="build-note">C001〜C780を収録。毎試合780枚からランダム100枚だけを採用し、あなた50枚・CPU50枚へ重複なしで配布。</p>
     </section>
 
     <section id="gameScreen" class="screen game-screen hidden" aria-live="polite">
@@ -2151,7 +2151,17 @@ window.NINE_NINE_CARDS = [{"id":"C001","name":"Mercedes-Benz W222","rarity":3,"r
 {"id":"C767","name":"茶坊主","rarity":1,"rarityText":"⭐","activation":"すべて発動","effects":["まさかの人脈。C021・C030・C110・C135・C353・C363・C370・C384・C555・C583・C663・C672・C675・C751〜C766からランダムに1枚を新規生成し、その場で使用する。","機嫌取り。①で使用したカードを自分の山札に加えてシャッフルする。このカードは捨て札に置く。"],"image":"C767.jpeg"},
 {"id":"C768","name":"徳島の爆サイ","rarity":2,"rarityText":"⭐⭐","activation":"すべて発動","effects":["どいつもドキチガイばっかりやな。相手の手札枚数と同じ値の通常ダメージを相手に1回与える。"],"image":"C768.jpeg"},
 {"id":"C769","name":"本当は","rarity":3,"rarityText":"⭐⭐⭐","activation":"すべて発動","effects":["本当は中学から好きだったんだよ。相手のライフ上限を15減らす。"],"image":"C769.jpeg"},
-{"id":"C770","name":"ヤン毛おばあ","rarity":2,"rarityText":"⭐⭐","activation":"すべて発動","effects":["多分　津田レディース。相手に6の通常ダメージを与える。"],"image":"C770.jpeg"}];
+{"id":"C770","name":"ヤン毛おばあ","rarity":2,"rarityText":"⭐⭐","activation":"すべて発動","effects":["多分　津田レディース。相手に6の通常ダメージを与える。"],"image":"C770.jpeg"},
+{"id":"C771","name":"坂本太郎","rarity":4,"rarityText":"⭐⭐⭐⭐","activation":"すべて発動","effects":["環境利用闘法。双方の手札からランダムに1枚ずつ選び、星の合計×2の通常ダメージを相手に与える。その後、選んだカードをそれぞれ元の手札側の捨て札に置く。"],"image":"C771.jpg"},
+{"id":"C772","name":"神々廻＆大佛","rarity":4,"rarityText":"⭐⭐⭐⭐","activation":"すべて発動","effects":["【神々廻】判断・サポート。使用時の自分のライフが20以上なら永続で通常与ダメージ×1.1・通常被ダメージ×0.9。8以上20未満ならこのターン終了時まで通常与ダメージ×1.5。8未満なら次の自分のターン開始時まで通常被ダメージを0にする。","【大佛】殲滅。相手に5の通常ダメージ、続けて1の通常ダメージを3回与える。その後、相手の手札をランダムに2枚捨てる。"],"image":"C772.jpg"},
+{"id":"C773","name":"殺連の亡霊 篁さん","rarity":5,"rarityText":"⭐⭐⭐⭐⭐","activation":"すべて発動","effects":["・・・・・。何も起こらない。","殺意感知。このゲーム中、ダメージを受けたヒットごとに、その時点の相手の現在ライフの50％にあたる貫通ダメージを相手に与える。【永続バフ】"],"image":"C773.jpg"},
+{"id":"C774","name":"宝石の肉 ジュエルミート","rarity":4,"rarityText":"⭐⭐⭐⭐","activation":"すべて発動","effects":["グルメ細胞活性化。このゲーム中、自分の通常被ダメージを0.9倍にする。【永続バフ】","膨大なエネルギー。自分のライフを10回復する。"],"image":"C774.jpg"},
+{"id":"C775","name":"センチュリースープ","rarity":4,"rarityText":"⭐⭐⭐⭐","activation":"すべて発動","effects":["グルメ細胞活性化。このゲーム中、自分の回復量を0.9倍にする。【永続バフ】","旨味の凝縮。自分のライフを10回復する。効果①を含め、適用中の回復補正が反映される。"],"image":"C775.jpg"},
+{"id":"C776","name":"乙骨憂太","rarity":4,"rarityText":"⭐⭐⭐⭐","activation":"すべて発動","effects":["領域展開「真贋相愛（しんがんそうあい）」。相手の捨て札からランダムに1枚を取り出し、自分がそのカード本体を使用する。","呪いの女王リカ。このゲーム中、相手が使用したカードを使用後に自分の捨て札に置く。【永続バフ】"],"image":"C776.jpg"},
+{"id":"C777","name":"東堂葵","rarity":3,"rarityText":"⭐⭐⭐","activation":"すべて発動","effects":["不義遊戯（ぶぎうぎ）。自分と相手の手札をすべて入れ替える。"],"image":"C777.jpg"},
+{"id":"C778","name":"両面宿儺の指","rarity":1,"rarityText":"⭐","activation":"すべて発動","effects":["全20本。C778を1枚新規生成し、自分の山札のランダムな位置に加える。","取り込む。自分のライフを2回復する。このゲーム中、通常与ダメージを1.1倍にする。【永続バフ】その後、使用したカード本体を除外する。"],"image":"C778.jpg"},
+{"id":"C779","name":"呪いの王 両面宿儺","rarity":5,"rarityText":"⭐⭐⭐⭐⭐","activation":"すべて発動","effects":["御廚子（みづし）。「解」相手の手札をランダムに1枚捨てる。「捌」相手のライフ上限を5減らす。「竈（かみの）『開（フーガ）』」相手に3の通常ダメージ。相手のターン終了時に与える継続通常ダメージの基礎値を1.5増やす。継続分は合計値を1ヒットで与える。","領域展開「伏魔御廚子（ふくまみづし）」。自分がサイコロを振る。1〜4なら効果①を「解」から再発動し、その後もう一度振る。5・6なら終了。"],"image":"C779.jpg"},
+{"id":"C780","name":"黒子テツヤ","rarity":1,"rarityText":"⭐","activation":"すべて発動","effects":["イグナイトパス。このターン終了時まで、自分の通常与ダメージと回復量をそれぞれ1.3倍にする。","ミスディレクション。自分の手札からカードを1枚選び、追加で使用してもよい。"],"image":"C780.jpg"}];
 
 </script>
   <script>
@@ -2203,7 +2213,7 @@ window.NINE_NINE_CARDS = [{"id":"C001","name":"Mercedes-Benz W222","rarity":3,"r
   let cpuRecoveryTimer = 0;
   let stallWatch={key:'',since:0,autoAttempted:false};
   const STORAGE_SAVE='nine_nine_match_v1';
-  const APP_VERSION='2.07';
+  const APP_VERSION='2.08';
   function imageSrc(path){
     if(typeof path!=='string')return '';
     return /^(?:C|BC)\d{3}\.(?:jpe?g|png)$/i.test(path)?`${path}?v=${APP_VERSION}`:path;
@@ -4474,10 +4484,11 @@ window.NINE_NINE_CARDS = [{"id":"C001","name":"Mercedes-Benz W222","rarity":3,"r
     return true;
   }
 
-  function discardToHolderPile(holderSide,id,reason='捨てる') {
-    const p=game[holderSide],idx=p.hand.indexOf(id);
+  function discardToHolderPile(holderSide,id,reason='捨てる',slot=null) {
+    const p=game[holderSide],idx=slot!=null&&p.hand[slot]===id?slot:p.hand.indexOf(id);
     if(idx<0)return false;
     p.hand.splice(idx,1);
+    clearMissingHandMarkers(p);
     queueDiscardFx([id],{zone:'hand',reason,holderSide});
     game.ownerByCard=game.ownerByCard||{};
     game.ownerByCard[id]=holderSide;
@@ -4639,16 +4650,23 @@ window.NINE_NINE_CARDS = [{"id":"C001","name":"Mercedes-Benz W222","rarity":3,"r
     if(p.forceHealNext) { p.forceHealNext=false; log(`${sideName(side)}：回復カード使用強制を消費。`); }
   }
 
+  function isUsableExtraCard(side,cid,{detached=false}={}){
+    const p=game[side];
+    if(game.usedPhysicalThisTurn.has(cid))return false;
+    if(cid==='C766'?c766HandDifference(side,detached)<=0:!catCardUseAllowed(side,cid))return false;
+    if(['C605','C669'].includes(cid)&&p.life>5)return false;
+    if(cid==='C158'&&p.life>15)return false;
+    if(cid==='C343'&&!c343Condition(side))return false;
+    if(cid==='C658'&&(Number(p.lastTurnDamageTaken)||0)<5)return false;
+    return byId.has(cid);
+  }
+
   function c679EligibleCards(side){
     const p=game[side],cap=activeRarityCap(side);
     const ban=p.effects.filter(e=>e.kind==='rarityBanMin'&&effectActive(e))
       .reduce((limit,e)=>Math.min(limit,Number(e.value)||99),99);
     return p.hand.filter(cid=>{
-      if(game.usedPhysicalThisTurn.has(cid)||!catCardUseAllowed(side,cid))return false;
-      if(['C605','C669'].includes(cid)&&p.life>5)return false;
-      if(cid==='C158'&&p.life>15)return false;
-      if(cid==='C343'&&!c343Condition(side))return false;
-      if(cid==='C658'&&(Number(p.lastTurnDamageTaken)||0)<5)return false;
+      if(!isUsableExtraCard(side,cid))return false;
       const rarity=byId.get(cid)?.rarity;
       return rarity!=null&&rarity<ban&&(cap==null||rarity<=cap);
     });
@@ -8163,16 +8181,34 @@ window.NINE_NINE_CARDS = [{"id":"C001","name":"Mercedes-Benz W222","rarity":3,"r
 
   const c760Continuations=new WeakMap();
 
+  function borrowDiscardCard(side,finish){
+    const foe=other(side),pile=game[foe].discard;
+    if(!pile.length)return finish();
+    const slot=randInt(pile.length),cid=pile[slot];
+    const cap=activeRarityCap(side),rarity=byId.get(cid)?.rarity;
+    const banned=game[side].effects.some(e=>e.kind==='rarityBanMin'&&effectActive(e)&&rarity>=e.value);
+    if(!isUsableExtraCard(side,cid,{detached:true})||banned||(cap!=null&&rarity>cap)){
+      queueCardReveal([cid],'真贋相愛','使用条件を満たさないため、相手の捨て札に残る。','C776 乙骨憂太',side);
+      return finish();
+    }
+    removeZoneCards(game[foe],'discard',slot,1);
+    game.ownerByCard[cid]=side;
+    return runDetachedCardUses(side,[cid],finish,{borrowed:true});
+  }
+
   function settleC760Use(stopped=false){
     const uses=game.c760Uses,frame=uses?.at(-1);
     if(!frame)return;
+    if(frame.borrowed&&frame.current){
+      settleActiveCard(game.resolving);
+      rememberMirrorTransfers(frame.side);
+    }else if(frame.current&&!frame.discarded&&(!frame.generated||stopped||rikaReceivesUsedCard(frame.side))){
+      game.ownerByCard[frame.current]=frame.side;
+      discardUsedCard(frame.side,frame.current,frame.side,frame.generated?'まさかの人脈':'二丁拳銃の健');
+      if(frame.generated)frame.discarded=true;
+    }
     game.resolving=frame.parent;
     game[frame.side].active=frame.parentActive;
-    if(frame.current&&!frame.discarded&&(!frame.generated||stopped)){
-      game[frame.side].discard.push(frame.current);
-      game.ownerByCard[frame.current]=frame.side;
-      log(`${frame.generated?'まさかの人脈':'二丁拳銃の健'}：使用した${frame.current}を自分の捨て札へ。`);
-    }
     if(frame.generated&&frame.discarded)frame.generatedDiscarded=true;
     frame.current=null;
     frame.discarded=false;
@@ -8192,10 +8228,12 @@ window.NINE_NINE_CARDS = [{"id":"C001","name":"Mercedes-Benz W222","rarity":3,"r
     return runDetachedCardUses(side,remaining,finish);
   }
 
-  function runDetachedCardUses(side,remaining,finish,{generated=false}={}){
-    const p=game[side],label=generated?'まさかの人脈':'二丁拳銃の健';
+  function runDetachedCardUses(side,remaining,finish,{generated=false,borrowed=false}={}){
+    const p=game[side];
+    const sourceId=borrowed?'C776':generated?'C767':'C760';
+    const label=borrowed?'真贋相愛':generated?'まさかの人脈':'二丁拳銃の健';
     const uses=game.c760Uses??=[];
-    const frame={side,remaining,parent:game.resolving,parentActive:p.active,current:null,discarded:false,generated};
+    const frame={side,remaining,parent:game.resolving,parentActive:p.active,current:null,discarded:false,generated,borrowed};
     uses.push(frame);
     const next=()=>{
       if(game.winner)return;
@@ -8205,20 +8243,21 @@ window.NINE_NINE_CARDS = [{"id":"C001","name":"Mercedes-Benz W222","rarity":3,"r
         return finish(!frame.generatedDiscarded);
       }
       const cid=frame.current=frame.remaining.shift();
-      const resolution={side,id:cid,wasNormal:false,c760Child:true,
+      const resolution={side,id:cid,wasNormal:false,c760Child:true,borrowed,lifeAtUse:game[side].life,
         c766HandDifference:cid==='C766'?c766HandDifference(side,true):undefined};
       game.resolving=resolution;
       // The calling effect supplies the destination for the detached card.
-      game[side].active=null;
+      game[side].active=borrowed?cid:null;
       game.usedPhysicalThisTurn.add(cid);
       recordPlay(side,cid);
       log(`${label}：${cid}「${byId.get(cid).name}」を追加で使用。`);
-      queueStep({kind:'reveal',side,kicker:`${generated?'C767':'C760'} ${label}`,title:`${cid} ${byId.get(cid).name}`,
+      queueStep({kind:'reveal',side,kicker:`${sourceId} ${label}`,title:`${cid} ${byId.get(cid).name}`,
         cardIds:[cid],onAcknowledge:()=>{
           if(uses.length>=20){
             log(`${label}：連鎖上限に達したためカードの効果を終了。`);
             return completeResolution();
           }
+          if(borrowed)return resolvePlayedCardEffects(side,cid);
           runUnifiedCardSequence(side,cid,{chained:true,onComplete:completeResolution});
         }});
     };
@@ -12179,6 +12218,117 @@ window.NINE_NINE_CARDS = [{"id":"C001","name":"Mercedes-Benz W222","rarity":3,"r
         case 'C770':
           hit(6,'多分　津田レディース');
           return finish();
+        case 'C771':{
+          const selected=[side,foe].flatMap(holder=>{
+            const hand=game[holder].hand;
+            if(!hand.length)return [];
+            const slot=randInt(hand.length);
+            return [{holder,slot,cid:hand[slot]}];
+          });
+          const stars=selected.reduce((sum,{cid})=>sum+(byId.get(cid)?.rarity||0),0);
+          if(stars)hit(stars*2,'環境利用闘法');
+          if(!game.winner)for(const {holder,slot,cid} of selected)discardToHolderPile(holder,cid,'環境利用闘法',slot);
+          return finish();
+        }
+        case 'C772':
+          if(index===0){
+            const label='【神々廻】判断・サポート';
+            if(ctx.lifeAtUse>=20){
+              addStatus(side,'outgoingMult',`${label}：通常与ダメ×1.1`,1.1,'buff',{ignoredByPiercing:true});
+              addStatus(side,'incomingMult',`${label}：通常被ダメ×0.9`,0.9);
+            }else if(ctx.lifeAtUse>=8){
+              addStatus(side,'outgoingMult',`${label}：このターンの通常与ダメ×1.5`,1.5,'buff',{
+                permanent:false,expireAfterTurnEndSide:game.turn,ignoredByPiercing:true});
+            }else addStatus(side,'incomingZero',`${label}：次の自ターン開始まで通常被ダメ0`,0,'buff',{expireAtSideStart:side});
+            return finish();
+          }
+          return runAutomaticAttack(side,id,index,4,n=>hit(n===1?5:1,`【大佛】殲滅 ${n}/4`),()=>{
+            for(let n=0;n<2&&op.hand.length;n++){
+              const slot=randInt(op.hand.length);
+              discardToHolderPile(foe,op.hand[slot],'【大佛】殲滅',slot);
+            }
+            finish();
+          },{quick:true});
+        case 'C773':
+          if(index===1)addStatus(side,'c773Counter','殺意感知：被ダメージごとに相手の現在ライフの50％の貫通ダメージ',0.5);
+          return finish();
+        case 'C774':
+          if(index===0)addStatus(side,'incomingMult','グルメ細胞活性化：通常被ダメ×0.9',0.9);
+          else recover(10,'膨大なエネルギー');
+          return finish();
+        case 'C775':
+          if(index===0)addStatus(side,'healMult','グルメ細胞活性化：回復量×0.9',0.9);
+          else recover(10,'旨味の凝縮');
+          return finish();
+        case 'C776':
+          if(index===0)return borrowDiscardCard(side,finish);
+          addStatus(side,'c776CollectUsed','呪いの女王リカ：相手の使用済みカードを自分の捨て札へ');
+          return finish();
+        case 'C777':{
+          [me.hand,op.hand]=[op.hand,me.hand];
+          for(const owner of [side,foe]){
+            const p=game[owner];
+            clearMissingHandMarkers(p);
+            for(const cid of p.hand)game.ownerByCard[cid]=owner;
+            rememberMirrorTransfers(owner);
+          }
+          log(`不義遊戯：手札を交換。自分${me.hand.length}枚／相手${op.hand.length}枚。`);
+          return finish();
+        }
+        case 'C778':
+          if(index===0){
+            if(!generationBlocked(side)){
+              registerGeneratedCard(side,id);
+              const slot=randInt(me.deck.length+1);
+              me.deck.splice(slot,0,id);
+              if(slot===0)me.faceUpTop=null;
+              queueCardReveal([id],'全20本','新規生成し、山札のランダムな位置へ。',id,side);
+            }
+          }else{
+            recover(2,'取り込む');
+            addStatus(side,'outgoingMult','取り込む：通常与ダメ×1.1',1.1,'buff',{ignoredByPiercing:true});
+            const exclude=cid=>{
+              game.removed.push(cid);
+              queueExclusionFx([cid],{side,reason:'取り込む：使用した両面宿儺の指を除外'});
+            };
+            if(c760Detached&&game.resolving?.c760Child){
+              game.c760Uses.at(-1).discarded=true;
+              exclude(id);
+            }else moveResolvingCard(id,ctx,exclude);
+          }
+          return finish();
+        case 'C779':
+          if(index===0){
+            if(op.hand.length){
+              const slot=randInt(op.hand.length);
+              discardToHolderPile(foe,op.hand[slot],'解（かい）',slot);
+            }
+            maxDelta(foe,-5,'捌（はち）');
+            hit(3,'竈（かみの）「開（フーガ）」');
+            if(!game.winner){
+              const existing=op.effects.find(e=>e.kind==='endTurnDamage'&&e.sourceCardId===id&&e.source===side);
+              const value=r1((existing?.value||0)+1.5);
+              const label=`竈：自ターン終了時に${fmt(value)}通常ダメージ`;
+              if(existing){existing.value=value;existing.label=label;}
+              else addStatus(foe,'endTurnDamage',label,value,'debuff',{source:side});
+            }
+            return finish();
+          }
+          {
+            const roll=()=>rollStageDie(side,id,{
+              title:'領域展開「伏魔御廚子」',label:'伏魔御廚子',
+              outcomeName:d=>d<=4?'御廚子を再発動':'再発動終了',
+              onResolved:d=>d<=4?runEffectIndexSequence(side,id,[0],ctx,roll):finish()
+            });
+            return roll();
+          }
+        case 'C780':
+          if(index===0){
+            const thisTurn={permanent:false,expireAfterTurnEndSide:game.turn};
+            addStatus(side,'outgoingMult','イグナイトパス：通常与ダメ×1.3',1.3,'buff',{...thisTurn,ignoredByPiercing:true});
+            addStatus(side,'healMult','イグナイトパス：回復量×1.3',1.3,'buff',thisTurn);
+          }else requestExtraUse(side,me.hand.filter(cid=>isUsableExtraCard(side,cid)),true,'ミスディレクション：手札から1枚を追加で使用してもよい');
+          return finish();
 
         case 'C390':
           addStatus(foe,'startTurnDamage','ボエボエ：ターン開始時2ダメージ',2,'debuff',{source:side,sourceCardId:id,permanent:true});return finish();
@@ -12202,7 +12352,7 @@ window.NINE_NINE_CARDS = [{"id":"C001","name":"Mercedes-Benz W222","rarity":3,"r
     'C061','C062','C064','C065','C067','C068','C069','C070','C072','C073','C075','C076','C077','C078',
     'C081','C084','C085','C086','C087','C090','C092','C093','C094','C095','C097','C098','C099','C100'
 ,'C101','C102','C104','C106','C108','C109','C110','C111','C112','C114','C117','C119','C120','C127','C129','C133','C135','C136','C139','C141','C142','C143','C144','C145','C146','C147','C148','C149','C150','C151','C152','C153','C154','C155','C156','C157','C158','C159','C160','C161','C162','C163','C164','C165','C166','C167','C168','C169','C170','C171','C172','C173','C174','C175','C176','C177','C178','C179','C180','C181','C182','C183','C184','C185','C186','C187','C188','C189','C190','C191','C192','C193','C194','C195','C196','C197','C198','C199','C200','C201','C202','C203','C204','C205','C206','C207','C208','C209','C210','C211','C212','C213','C214','C215','C216','C217','C218','C219','C220','C221','C222','C223','C224','C225','C226','C227','C228','C229','C230','C231','C232','C233','C234','C235','C236','C237','C238','C239','C240','C241','C242','C243','C244','C245','C246','C247','C248','C249','C250','C251','C252','C253','C254','C255','C256','C257','C258','C259','C260','C261','C262','C263','C264','C265','C266','C267','C268','C269','C270','C271','C272','C273','C274','C275','C276','C277','C278','C279','C280','C281','C282','C283','C284','C285','C286','C287','C288','C289','C290','C291','C292','C293','C294','C295','C296','C297','C298','C299','C300','C301','C302','C303','C304','C305','C306','C307','C308','C309','C310','C311','C312','C313','C314','C315','C316','C317','C318','C319','C320','C321','C322','C323','C324','C325','C326','C327','C328','C329','C330','C331','C332','C333','C334','C335','C336','C337','C338','C339','C340','C341','C342','C343','C344','C345','C346','C347','C348','C349','C350','C351','C352','C353','C354','C355','C356','C357','C358','C359','C360','C361','C362','C363','C364','C365','C366','C367','C368','C369','C370','C371','C372','C373','C374','C375','C376','C377','C378','C379','C380','C381','C382','C383','C384','C385','C386','C387','C388','C389','C390','C391','C392','C393','C394','C395','C396','C397','C398','C399','C400','C401','C402','C403','C404','C405','C406','C407','C408','C409','C410','C411','C412','C413','C414','C415','C416','C417','C418','C419','C420','C421','C422','C423','C424','C425','C426','C427','C428','C429','C430','C431','C432','C433','C434','C435','C436','C437','C438','C439','C440','C441','C442','C443','C444','C445','C446','C447','C448','C449','C450','C451','C452','C453','C454','C455','C456','C457','C458','C459','C460','C461','C462','C463','C464','C465','C466','C467','C468','C469','C470']);
-  for(let n=671;n<=770;n++)STAGED_MULTI_IDS.add(`C${n}`);
+  for(let n=671;n<=780;n++)STAGED_MULTI_IDS.add(`C${n}`);
   const STAGED_SPECIAL_SINGLE_IDS=new Set(['C009','C012','C040','C088','C089','C103','C105','C107','C115','C116','C122','C124','C125','C128','C137']);
   Array.from({length:10},(_,i)=>`C${121+i}`).forEach(id=>STAGED_MULTI_IDS.add(id));
   Array.from({length:10},(_,i)=>`C${131+i}`).forEach(id=>STAGED_MULTI_IDS.add(id));
@@ -12316,6 +12466,7 @@ window.NINE_NINE_CARDS = [{"id":"C001","name":"Mercedes-Benz W222","rarity":3,"r
     }
     const ctx={side,id,chained,handDifference};
     if(id==='C693')ctx.lifeAtUse=game[side].life;
+    if(id==='C772')ctx.lifeAtUse=(resolution?.id===id?resolution.lifeAtUse:null)??game[side].life;
 
     const begin=(indices,branchMeta=null)=>{
       ctx.branchMeta=branchMeta;
@@ -12476,9 +12627,16 @@ window.NINE_NINE_CARDS = [{"id":"C001","name":"Mercedes-Benz W222","rarity":3,"r
     }
     const p = game[side], idx = p.hand.indexOf(id);
     if (idx < 0) return;
+    const lifeAtUse=p.life;
     const handDifference=c766HandDifference(side);
     const returnsByC679=game.phase==='extraPlay'&&game.pendingExtra?.side===side&&game.pendingExtra.returnToHand;
-    const disposeBeforeEffect=()=>{
+    const disposeBeforeEffect=(used=false)=>{
+      if(used&&rikaReceivesUsedCard(side)){
+        discardUsedCard(side,id,side);
+        p.lastUsedDiscard=null;
+        if(returnsByC679&&game.pendingExtra)game.pendingExtra.returnToHand=false;
+        return;
+      }
       if(returnsByC679){
         p.hand.push(id);
         if(game.pendingExtra)game.pendingExtra.returnToHand=false;
@@ -12522,7 +12680,7 @@ window.NINE_NINE_CARDS = [{"id":"C001","name":"Mercedes-Benz W222","rarity":3,"r
       if(game.phase==='play'&&!forcedDraw)consumeNormalUseRestrictions(side);
       if(game.phase==='extraPlay')game.pendingExtra=null;
       if(p.forceChosenNext===id){p.forceChosenNext=null;p.forceChosenIgnoreConditions=false;p.forceChosenHiddenByAra=false;}
-      p.hand.splice(idx,1);disposeBeforeEffect();game.usedPhysicalThisTurn.add(id);recordPlay(side,id);
+      p.hand.splice(idx,1);disposeBeforeEffect(true);game.usedPhysicalThisTurn.add(id);recordPlay(side,id);
       game[side].lastUsedCardId=id;game[side].lastUsedCardTurnNo=game.turnNo;
       if(game.turnLedger?.side===side)game.turnLedger.lastNormalCardId=id;
       render();cardUseFx(side,id);
@@ -12566,7 +12724,7 @@ window.NINE_NINE_CARDS = [{"id":"C001","name":"Mercedes-Benz W222","rarity":3,"r
     if(drug){
       const pending=drug.data?.pendingCardId||null;
       const pendingHandDifference=drug.data?.c766HandDifferenceAtUse;
-      p.hand.splice(idx,1);disposeBeforeEffect();game.usedPhysicalThisTurn.add(id);recordPlay(side,id);
+      p.hand.splice(idx,1);disposeBeforeEffect(true);game.usedPhysicalThisTurn.add(id);recordPlay(side,id);
       if(p.forceChosenNext===id){p.forceChosenNext=null;p.forceChosenIgnoreConditions=false;p.forceChosenHiddenByAra=false;}
       drug.data={pendingCardId:id,c766HandDifferenceAtUse:id==='C766'?handDifference:undefined};
       log(`超人薬：${id}「${byId.get(id)?.name||''}」の効果を次のカード使用時まで保留。`);
@@ -12680,7 +12838,7 @@ window.NINE_NINE_CARDS = [{"id":"C001","name":"Mercedes-Benz W222","rarity":3,"r
     if(returnsByC679)game.c679ReturningCard={side,id,alreadyRemoved:game.removed.filter(cid=>cid===id).length};
     p.newCard=null;
     game.phase='resolve';
-    game.resolving={side,id,wasNormal,hallucinated,c766HandDifference:id==='C766'?handDifference:undefined};
+    game.resolving={side,id,wasNormal,hallucinated,lifeAtUse,c766HandDifference:id==='C766'?handDifference:undefined};
     const c=byId.get(id);
     log(`${sideName(side)}：${id}「${c?.name || ''}」を使用。`);
     recordPlay(side,id);
@@ -12689,6 +12847,11 @@ window.NINE_NINE_CARDS = [{"id":"C001","name":"Mercedes-Benz W222","rarity":3,"r
     p.lastUsedDiscard=null;
     game[side].lastUsedCardTurnNo=game.turnNo;
     if(game.turnLedger?.side===side)game.turnLedger.lastNormalCardId=id;
+    resolvePlayedCardEffects(side,id,{selectedId,forcedByAra,araConditionMet});
+  }
+
+  function resolvePlayedCardEffects(side,id,{selectedId=null,forcedByAra=false,araConditionMet=true}={}){
+    const c=byId.get(id);
     const erinaJudge=game[side].effects.find(e=>e.kind==='c282NextCardJudge'&&effectActive(e));
     const nullifiedByErina=!!erinaJudge&&((c?.rarity||0)<=4);
     const c383Contract=game[side].effects.find(e=>e.kind==='c383Contract'&&effectActive(e));
@@ -12699,9 +12862,9 @@ window.NINE_NINE_CARDS = [{"id":"C001","name":"Mercedes-Benz W222","rarity":3,"r
     const pressureOwner=other(side);
     const pressure=game[pressureOwner].effects.find(e=>e.kind==='c276Pressure'&&!e.data?.captured);
     if(pressure){pressure.data=pressure.data||{};pressure.data.captured=id;log(`プレッシャー：${id}「${c?.name||''}」のすべての効果を記録。`);}
-    const invertTargets=!!game[side].invertTargetsNext && game[side].forceChosenNext===selectedId;
+    const invertTargets=!!selectedId && !!game[side].invertTargetsNext && game[side].forceChosenNext===selectedId;
     if(invertTargets){game[side].invertTargetsNext=false;log(`鏡花水月：${id}の「自分／相手」をすべて反転して処理。`);}
-    if(game[side].forceChosenNext===selectedId){game[side].forceChosenNext=null;game[side].forceChosenIgnoreConditions=false;game[side].forceChosenHiddenByAra=false;}
+    if(selectedId&&game[side].forceChosenNext===selectedId){game[side].forceChosenNext=null;game[side].forceChosenIgnoreConditions=false;game[side].forceChosenHiddenByAra=false;}
     render();
     cardUseFx(side,id);
     afterSteps(()=>{
@@ -12711,9 +12874,9 @@ window.NINE_NINE_CARDS = [{"id":"C001","name":"Mercedes-Benz W222","rarity":3,"r
         const amount=r1(game[side].max*.6),source=validSide(c383Contract.source)?c383Contract.source:other(side);
         noteEffectActivation(source,1,'C383 効果②');
         queueStep({kind:'effect',side:source,kicker:'C383 笑ゥせぇるすまん 喪黒福造',title:'効果② ドーン!!',main:`${fmt(amount)}ダメージ`,detail:`${sideName(side)}のライフ上限 ${fmt(game[side].max)} × 60％。${id}「${c?.name||''}」は効果発動前にゲームから除外されます。`});
-        withCardSource(source,'C383',()=>damage(source,side,amount,'ドーン!!'));
         if(game[side].active===id)game[side].active=null;
         if(!game.removed.includes(id))game.removed.push(id);
+        withCardSource(source,'C383',()=>damage(source,side,amount,'ドーン!!'));
         queueExclusionFx([id],{side,reason:'制約により効果発動前にゲームから除外。'});
         log(`制約：${id}「${c?.name||''}」を効果発動前に除外し、制約を解除。`);
         return afterSteps(()=>{if(!game.winner)completeResolution();});
@@ -12760,6 +12923,49 @@ window.NINE_NINE_CARDS = [{"id":"C001","name":"Mercedes-Benz W222","rarity":3,"r
     return game.c679ReturningCard?.id===id;
   }
 
+  function rikaReceivesUsedCard(side){
+    return game[other(side)].effects.some(e=>e.kind==='c776CollectUsed'&&effectActive(e));
+  }
+
+  function discardUsedCard(side,id,owner,reason='使用後'){
+    if(rikaReceivesUsedCard(side)){
+      owner=other(side);
+      game.ownerByCard[id]=owner;
+      log(`呪いの女王リカ：${id}を${sideName(owner)}の捨て札へ。`);
+    }else {
+      log(`${id}の処理完了 → ${sideName(owner)}の捨て札（${reason}）。`);
+    }
+    game[owner].discard.push(id);
+    if(owner!==side)rememberMirrorTransfers(owner);
+    return owner;
+  }
+
+  function settleActiveCard(resolution){
+    if(!resolution)return;
+    const {side,id}=resolution,p=game[side];
+    if(game.c679ReturningCard?.side===side&&c679Returning(id)){
+      if(!rikaReceivesUsedCard(side)||p.active!==id)returnC679Card();
+      else delete game.c679ReturningCard;
+    }
+    if(p.active!==id)return;
+    p.active=null;
+    const owner=resolution.hallucinated||resolution.borrowed?side:ownerOf(id,side);
+    if(rikaReceivesUsedCard(side)){
+      if(game.returnActiveToHand?.[side]===id)delete game.returnActiveToHand[side];
+      if(game.returnActiveToDeck?.[side]===id)delete game.returnActiveToDeck[side];
+      discardUsedCard(side,id,owner);
+    }else if(game.returnActiveToHand?.[side]===id){
+      delete game.returnActiveToHand[side];game[owner].hand.push(id);
+      log(`${id}の処理完了 → ${sideName(owner)}の手札へ移動した。`);
+    }else if(game.returnActiveToDeck?.[side]===id){
+      delete game.returnActiveToDeck[side];const at=randInt(game[owner].deck.length+1);game[owner].deck.splice(at,0,id);
+      log(`${id}の処理完了 → にげだした！で${sideName(owner)}の山札へ戻った。`);
+    }else if(id!=='C767'&&p.effects.some(e=>e.kind==='c685BabyRush'&&effectActive(e))){
+      p.hand.push(id);
+      log(`ベビーラッシュ：${id}を${sideName(side)}の手札へ戻した。`);
+    }else if(discardUsedCard(side,id,owner)===side&&p.lastUsedCardId===id)markPlayedDiscard(p,id);
+  }
+
   function completeResolution() {
     if (!game?.resolving || game.winner) return;
     if(game.resolving.c760Child){
@@ -12772,25 +12978,7 @@ window.NINE_NINE_CARDS = [{"id":"C001","name":"Mercedes-Benz W222","rarity":3,"r
     const {side,id,wasNormal}=game.resolving, p=game[side];
     const resumeAfterForcedDraw=id==='C437'&&!!p.c437ResumeNormal;
     if(resumeAfterForcedDraw)delete p.c437ResumeNormal;
-    if(game.c679ReturningCard?.side===side&&c679Returning(id))returnC679Card();
-    if (p.active===id) {
-      p.active=null;
-      const owner=game.resolving.hallucinated?side:ownerOf(id,side);
-      if(game.returnActiveToHand?.[side]===id){
-        delete game.returnActiveToHand[side];game[owner].hand.push(id);
-        log(`${id}の処理完了 → ${sideName(owner)}の手札へ移動した。`);
-      }else if(game.returnActiveToDeck?.[side]===id){
-        delete game.returnActiveToDeck[side];const at=randInt(game[owner].deck.length+1);game[owner].deck.splice(at,0,id);
-        log(`${id}の処理完了 → にげだした！で${sideName(owner)}の山札へ戻った。`);
-      }else if(id!=='C767'&&p.effects.some(e=>e.kind==='c685BabyRush'&&effectActive(e))){
-        p.hand.push(id);
-        log(`ベビーラッシュ：${id}を${sideName(side)}の手札へ戻した。`);
-      }else{
-        game[owner].discard.push(id);
-        if(owner===side&&p.lastUsedCardId===id)markPlayedDiscard(p,id);
-        log(`${id}の処理完了 → ${sideName(owner)}の捨て札へ。`);
-      }
-    }
+    settleActiveCard(game.resolving);
     game.resolving=null;
     repairPhysicalDuplicates('カード処理完了');
     render();
@@ -12885,7 +13073,7 @@ window.NINE_NINE_CARDS = [{"id":"C001","name":"Mercedes-Benz W222","rarity":3,"r
     const endEffects=[...p.effects].filter(e=>effectActive(e) && ['endTurnHeal','endTurnDamage','c652EndDamage','endTurnPiercingDamage','endTurnSelfDamage','c041Bomb','c477Venom','c509Poison','endTurnNormalSelfDamage','percentMaxEndSelfDamage','endTurnHitOther','percentEndDamage','poisonGrowth','delayedBomb','biasBacklash','sandstorm','compressedEndDamage','madaraSecond','defer25','c125Risk','c126RestoreDebuffs','c275DoomWish','c281EndHeal','c281EndDamage','c335Execution','c419MaxDrain','c441MaxDrain','c610DelayedSelf','c617Tsunami'].includes(e.kind));
     for(const e of endEffects) {
       if(game.winner) return;
-      if(['C699','C748','C763'].includes(e.sourceCardId)&&(!p.effects.includes(e)||!effectActive(e)))continue;
+      if(['C699','C748','C763','C779'].includes(e.sourceCardId)&&(!p.effects.includes(e)||!effectActive(e)))continue;
       const previousSource=game.currentSourceCard;
       const periodicSource=resolveDamageSource(e.source);
       if(periodicSource&&e.sourceCardId)game.currentSourceCard={side:periodicSource,id:e.sourceCardId,periodic:true};
@@ -13834,6 +14022,7 @@ window.NINE_NINE_CARDS = [{"id":"C001","name":"Mercedes-Benz W222","rarity":3,"r
     if (!game || game.winner) return;
     for(const pending of [...(game.c206PendingDiscards||[])].reverse())settleC206Discard(pending);
     while(game.c760Uses?.length)settleC760Use(true);
+    if(game.resolving&&rikaReceivesUsedCard(game.resolving.side))settleActiveCard(game.resolving);
     clearMatchSave();
     game.winner=winner; game.phase='gameover';
     clearCpuTimers();
@@ -13854,6 +14043,7 @@ window.NINE_NINE_CARDS = [{"id":"C001","name":"Mercedes-Benz W222","rarity":3,"r
     if (!game || game.winner) return;
     for(const pending of [...(game.c206PendingDiscards||[])].reverse())settleC206Discard(pending);
     while(game.c760Uses?.length)settleC760Use(true);
+    if(game.resolving&&rikaReceivesUsedCard(game.resolving.side))settleActiveCard(game.resolving);
     clearMatchSave();
     game.winner='draw'; game.phase='gameover'; clearCpuTimers();
     log(`引き分け。理由：${reason}`); render(); els.gameScreen.classList.remove('game-over-flash'); void els.gameScreen.offsetWidth; els.gameScreen.classList.add('game-over-flash'); els.phaseText.textContent=`引き分け / ${reason}`;
@@ -14126,15 +14316,9 @@ window.NINE_NINE_CARDS = [{"id":"C001","name":"Mercedes-Benz W222","rarity":3,"r
       if(game.returnActiveToHand?.[source]===id)delete game.returnActiveToHand[source];
       if(game.returnActiveToDeck?.[source]===id)delete game.returnActiveToDeck[source];
       if(game.c679ReturningCard?.side===source&&c679Returning(id))game.c679ReturningCard=null;
-      if(attack.c760Child){
-        const frame=game.c760Uses.at(-1);
-        frame.discarded=true;
-        attacker.discard.push(id);
-        game.ownerByCard[id]=source;
-      }else if(attack.hallucinated){
-        attacker.discard.push(id);
-        log(`${id} → ${sideName(source)}の捨て札（居合の達人）。`);
-      }else putInOwnerDiscard(id,source,'居合の達人');
+      if(attack.c760Child){game.c760Uses.at(-1).discarded=true;game.ownerByCard[id]=source;}
+      const owner=attack.c760Child||attack.hallucinated?source:ownerOf(id,source);
+      discardUsedCard(source,id,owner,'居合の達人');
       if(attacker.discard.at(-1)===id&&attacker.lastUsedCardId===id)markPlayedDiscard(attacker,id);
       queueDiscardFx([id],{zone:'active',kicker:'C730 座頭市',reason:'居合の達人：使用中のカードを捨て、残りの効果を無効化',holderSide:source});
       log(`居合の達人：${id}の残りの効果を打ち切った。`);
@@ -14145,6 +14329,21 @@ window.NINE_NINE_CARDS = [{"id":"C001","name":"Mercedes-Benz W222","rarity":3,"r
       if(cardContinuationDepth)throw CARD_INTERRUPTED;
     }
     return true;
+  }
+
+  function triggerTakamuraCounter(side,actual){
+    if(actual<=0||game.winner||game.c651RetaliationDepth)return;
+    const foe=other(side);
+    const counters=game[side].effects.filter(e=>e.kind==='c773Counter'&&effectActive(e));
+    for(const e of counters){
+      if(game.winner||game[foe].life<=0)break;
+      const amount=r1(game[foe].life*e.value);
+      if(amount<=0)continue;
+      noteEffectActivation(side,1,'C773 効果②');
+      game.c651RetaliationDepth=1;
+      try{withCardEffectSource(side,'C773',1,()=>damage(side,foe,amount,'殺意感知',{piercing:true}));}
+      finally{game.c651RetaliationDepth=0;}
+    }
   }
 
   function retaliateOnHit(source,target,actual,{piercing=false,c651Retaliation=false,selfInflicted=false}={}){
@@ -14307,6 +14506,8 @@ window.NINE_NINE_CARDS = [{"id":"C001","name":"Mercedes-Benz W222","rarity":3,"r
       const lifeActivities=[...game[source].effects].filter(e=>e.kind==='c540LifeActivity'&&effectActive(e));
       for(const e of lifeActivities){noteEffectActivation(source,1,'C540 効果①');heal(source,Number(e.value)||3,'生命活動');}
     }
+    triggerTakamuraCounter(to,r1(lifeBefore-lifeAfter));
+    if(game.winner)return actual;
     retaliateOnHit(source,to,actual,opts);
     if(!opts.reflected&&source&&to===other(source)){
       const visions=[...game[to].effects].filter(e=>e.kind==='c542MetaVision'&&effectActive(e)).sort((a,b)=>a.eid-b.eid);
@@ -14389,7 +14590,8 @@ window.NINE_NINE_CARDS = [{"id":"C001","name":"Mercedes-Benz W222","rarity":3,"r
     const lifeAfter=game[side].life,maxAfter=game[side].max;
     log(`${label}：${sideName(side)}が${fmt(amount)}自傷ダメージ。LIFE ${fmt(game[side].life)} / ${fmt(game[side].max)}`);
     render(); lifeFx(side,amount,'damage'); fieldEventFx(side,'damage'); combatFx(side,amount,'damage',label,false,false,{before:lifeBefore,after:lifeAfter,maxBefore,maxAfter});
-    if(checkLifeLoss())return amount;
+    triggerTakamuraCounter(side,actual);
+    if(game.winner||checkLifeLoss())return amount;
     for(const e of [...game[side].effects].filter(e=>e.kind==='c515Regeneration'&&effectActive(e))){if(game.winner)break;heal(side,amount,e.label);}
     return amount;
   }
@@ -14443,7 +14645,9 @@ window.NINE_NINE_CARDS = [{"id":"C001","name":"Mercedes-Benz W222","rarity":3,"r
     recoverFromOpponentDamage(source,sideA,r1(beforeA-afterA),{selfInflicted:sideA===selfSide});
     recoverFromOpponentDamage(source,sideB,r1(beforeB-afterB),{selfInflicted:sideB===selfSide});
 
-    if(checkLifeLoss())return true;
+    triggerTakamuraCounter(sideA,r1(beforeA-afterA));
+    triggerTakamuraCounter(sideB,r1(beforeB-afterB));
+    if(game.winner||checkLifeLoss())return true;
 
     retaliateOnHit(source,sideA,a,{selfInflicted:sideA===selfSide});
     retaliateOnHit(source,sideB,b,{selfInflicted:sideB===selfSide});
@@ -15513,14 +15717,14 @@ window.NINE_NINE_CARDS = [{"id":"C001","name":"Mercedes-Benz W222","rarity":3,"r
     const check=(name,pass,detail='')=>tests.push({name,pass:!!pass,detail:String(detail||'')});
     try{
       const ids=CARDS.map(c=>c.id),names=CARDS.map(c=>String(c.name||'').trim().toLowerCase());
-      check('カード770枚',CARDS.length===770,`${CARDS.length}枚`);
-      check('カード番号順 C001〜C770',CARDS.every((c,i)=>c.id===`C${String(i+1).padStart(3,'0')}`),'番号順固定');
+      check('カード780枚',CARDS.length===780,`${CARDS.length}枚`);
+      check('カード番号順 C001〜C780',CARDS.every((c,i)=>c.id===`C${String(i+1).padStart(3,'0')}`),'番号順固定');
       check('ID重複なし',new Set(ids).size===CARDS.length,`${new Set(ids).size}/${CARDS.length}`);
       check('カード名重複なし',new Set(names).size===CARDS.length,`${new Set(names).size}/${CARDS.length}`);
-      const expected=Array.from({length:770},(_,i)=>`C${String(i+1).padStart(3,'0')}`);
-      check('C001〜C770連番',expected.every(id=>byId.has(id)));
+      const expected=Array.from({length:780},(_,i)=>`C${String(i+1).padStart(3,'0')}`);
+      check('C001〜C780連番',expected.every(id=>byId.has(id)));
       check('レアリティ1〜5',CARDS.every(c=>Number.isInteger(c.rarity)&&c.rarity>=1&&c.rarity<=5));
-      check('カード画像770枚',CARDS.every(c=>typeof c.image==='string'&&(/^(data:image\/|asset_|C\d{3}\.(?:jpe?g|png)$)/.test(c.image))),`${CARDS.filter(c=>typeof c.image==='string'&&(/^(data:image\/|asset_|C\d{3}\.(?:jpe?g|png)$)/.test(c.image))).length}/770`);
+      check('カード画像780枚',CARDS.every(c=>typeof c.image==='string'&&(/^(data:image\/|asset_|C\d{3}\.(?:jpe?g|png)$)/.test(c.image))),`${CARDS.filter(c=>typeof c.image==='string'&&(/^(data:image\/|asset_|C\d{3}\.(?:jpe?g|png)$)/.test(c.image))).length}/780`);
 
       const revisedIds=['C032','C041','C045','C047','C049','C070','C075','C086'];
       const revisedRarities=[2,3,3,3,2,2,4,4];
@@ -15534,7 +15738,7 @@ window.NINE_NINE_CARDS = [{"id":"C001","name":"Mercedes-Benz W222","rarity":3,"r
       check('複数効果を全て段階処理',
         multiIds.every(id=>STAGED_MULTI_IDS.has(id)||STAGED_SPECIAL_SINGLE_IDS.has(id)||resolverCases.has(id)),
         `${multiIds.filter(id=>STAGED_MULTI_IDS.has(id)||STAGED_SPECIAL_SINGLE_IDS.has(id)||resolverCases.has(id)).length}/${multiIds.length}枚`);
-      check('C001〜C770 resolver/段階処理登録',expected.every(id=>resolverCases.has(id)||STAGED_MULTI_IDS.has(id)||STAGED_SPECIAL_SINGLE_IDS.has(id)),`${expected.filter(id=>resolverCases.has(id)||STAGED_MULTI_IDS.has(id)||STAGED_SPECIAL_SINGLE_IDS.has(id)).length}/770`);
+      check('C001〜C780 resolver/段階処理登録',expected.every(id=>resolverCases.has(id)||STAGED_MULTI_IDS.has(id)||STAGED_SPECIAL_SINGLE_IDS.has(id)),`${expected.filter(id=>resolverCases.has(id)||STAGED_MULTI_IDS.has(id)||STAGED_SPECIAL_SINGLE_IDS.has(id)).length}/780`);
       check('C032 平等パンチは直前相手ターン実ダメージの通常反撃',stageSrc.includes("hit(me.lastTurnDamageTaken||0,'平等パンチ')")&&byId.get('C032')?.effects?.[0]?.includes('実際に受けたダメージの合計値'));
       check('C041 設置→次の相手ターン終了時に手札3枚破壊',stageSrc.includes("'c041Bomb','設置：次の自分のターン終了時に大爆発',3")&&processEndTurn.toString().includes("e.kind==='c041Bomb'")&&processEndTurn.toString().includes('Math.min(3,p.hand.length)'));
       check('C045 効果①→②・デバフ全解除＋相手手札永続公開',STAGED_MULTI_IDS.has('C045')&&stageSrc.includes("clearStatuses(side,'debuff')")&&stageSrc.includes("'handRevealed','ハッキング：手札を公開'"));
@@ -15663,11 +15867,11 @@ window.NINE_NINE_CARDS = [{"id":"C001","name":"Mercedes-Benz W222","rarity":3,"r
       check('MVPに持続ダメージ・戦況変化を集計',recordContribution.toString().includes('src.periodic')&&mvpFor.toString().includes('periodicDamage')&&mvpFor.toString().includes('utility')&&processEndTurn.toString().includes('periodic:true'));
       const stagedCases=new Set([...executeStagedEffect.toString().matchAll(/case ['"](C\d{3})['"]/g)].map(m=>m[1]));
       const allExecutable=expected.every(id=>resolverCases.has(id)||stagedCases.has(id));
-      check('C001〜C770 実処理経路',allExecutable,`${expected.filter(id=>resolverCases.has(id)||stagedCases.has(id)).length}/770`);
+      check('C001〜C780 実処理経路',allExecutable,`${expected.filter(id=>resolverCases.has(id)||stagedCases.has(id)).length}/780`);
       check('全カード効果文あり',CARDS.every(c=>Array.isArray(c.effects)&&c.effects.length>=1&&c.effects.every(Boolean)));
       check('図鑑テスト固定サイコロ',rollDie.toString().includes('forcedDieQueue'));
       check('C118 サイコロ→決定効果→処理',selectStageBranch.toString().includes("case 'C118'")&&stageSrc.includes("case 'C118'"),'出目1〜6を3効果へ分岐');
-      check('通常モード770枚→ランダム100枚採用',CARDS.length===770&&balancedDeal(CARDS,'standard').every(x=>x.length===50),'各50枚・残り670枚は不採用');
+      check('通常モード780枚→ランダム100枚採用',CARDS.length===780&&balancedDeal(CARDS,'standard').every(x=>x.length===50),'各50枚・残り680枚は不採用');
       check('C111〜C600画像参照',CARDS.slice(110).every(c=>typeof c.image==='string'&&(/^(data:image\/|asset_|C\d{3}\.(?:jpe?g|png)$)/.test(c.image))),`${CARDS.slice(110).filter(c=>typeof c.image==='string'&&(/^(data:image\/|asset_|C\d{3}\.(?:jpe?g|png)$)/.test(c.image))).length}/490`);
       const damageSrc=computeDamageDetailed.toString();
       check('ダメージ計算 NaN防止',damageSrc.includes('Math.max(0,r1(amount))'));
@@ -15876,7 +16080,7 @@ window.NINE_NINE_CARDS = [{"id":"C001","name":"Mercedes-Benz W222","rarity":3,"r
       check('C271〜C280 指定レアリティ',JSON.stringify(CARDS.slice(270,280).map(c=>c.rarity))===JSON.stringify([4,5,2,2,4,4,4,4,4,5])&&CARDS.slice(270,280).every(c=>c.rarityText==='⭐'.repeat(c.rarity)),'4・5・2・2・4・4・4・4・4・5');
       check('C271/C274 ダメージ後に相手サイコロ',stageSrc.includes("case 'C271'")&&stageSrc.includes("rollStageDie(foe,id")&&stageSrc.includes("case 'C274'"));
       check('C275 選択ドロー・2回目終了時',stageSrc.includes("case 'C275'")&&processEndTurn.toString().includes("e.kind==='c275DoomWish'")&&stageSrc.includes('selectCardsTap'));
-      check('C276 フォーム選択・記録・開始時攻撃',selectStageBranch.toString().includes("case 'C276'")&&playCard.toString().includes("kind==='c276Pressure'")&&continueTurnAfterUnlock.toString().includes("kind==='c276ShadowStrike'"));
+      check('C276 フォーム選択・記録・開始時攻撃',selectStageBranch.toString().includes("case 'C276'")&&resolvePlayedCardEffects.toString().includes("kind==='c276Pressure'")&&continueTurnAfterUnlock.toString().includes("kind==='c276ShadowStrike'"));
       check('C278 通常・貫通を毎ヒット判定',stageSrc.includes("'wonderGuard','ふしぎなまもり：被ダメージごとに回避判定'")&&damage.toString().includes("e.kind==='wonderGuard'")&&damage.toString().includes('const d=rollDie(to),blocked=d<=5'));
       check('C279 捨て札連動倍率・現在値表示',
         stageSrc.includes("'discardScalingOut'")&&
@@ -15889,7 +16093,7 @@ window.NINE_NINE_CARDS = [{"id":"C001","name":"Mercedes-Benz W222","rarity":3,"r
       check('C281〜C290 専用処理',Array.from({length:10},(_,i)=>`C${281+i}`).every(id=>STAGED_MULTI_IDS.has(id)&&stageSrc.includes(`case '${id}'`)),'10/10');
       check('C281〜C290 JPEG統一',CARDS.slice(280,290).every(c=>c.image===`${c.id}.jpeg`),'10/10');
       check('C281〜C290 指定レアリティ',JSON.stringify(CARDS.slice(280,290).map(c=>c.rarity))===JSON.stringify([4,4,4,4,3,4,3,4,4,4])&&CARDS.slice(280,290).every(c=>c.rarityText==='⭐'.repeat(c.rarity)),'4・4・4・4・3・4・3・4・4・4');
-      check('C282 次カード⭐1〜4全無効',playCard.toString().includes('c282NextCardJudge')&&playCard.toString().includes('nullifiedByErina'));
+      check('C282 次カード⭐1〜4全無効',resolvePlayedCardEffects.toString().includes('c282NextCardJudge')&&resolvePlayedCardEffects.toString().includes('nullifiedByErina'));
       check('C284 3分岐ゲーム除外',selectStageBranch.toString().includes("case 'C284'")&&stageSrc.includes("case 'C284'")&&stageSrc.includes('game.removed.push'));
       check('C287 反復安全装置',stageSrc.includes('ctx.c287Count<50')&&stageSrc.includes("runEffectIndexSequence(side,id,[1]"));
       check('C288 全効果コピー・循環防止',stageSrc.includes("case 'C288'")&&stageSrc.includes("copied==='C288'")&&stageSrc.includes('runUnifiedCardSequence(side,copied'));
@@ -15957,7 +16161,7 @@ window.NINE_NINE_CARDS = [{"id":"C001","name":"Mercedes-Benz W222","rarity":3,"r
       check('C561〜C570 JPG登録',CARDS.slice(560,570).every(c=>c.image===`${c.id}.jpg`),'10/10');
       check('C561 ターン確定履歴',stageSrc.includes('previousOpponentTurnLedger(side)')&&damage.toString().includes('turnLedger.damageReceived')&&heal.toString().includes('turnLedger.healed')&&playCard.toString().includes('lastNormalCardId=id'));
       check('C563×C565 除外・無効',processC563AtTurnStart.toString().includes("excludeCardFromZone")&&exclusionBlocked.toString().includes("kind==='exclusionImmunity'"));
-      check('C569 使用中カード譲渡・通常捨て札回避',stageSrc.includes("me.active=null;op.hand.push(id)")&&completeResolution.toString().includes('if (p.active===id)'));
+      check('C569 使用中カード譲渡・通常捨て札回避',stageSrc.includes("me.active=null;op.hand.push(id)")&&settleActiveCard.toString().includes('if(p.active!==id)return'));
       check('C570 永続3デバフ',stageSrc.includes("鬼道：通常・貫通与ダメ×0.9")&&stageSrc.includes("鬼道：通常・貫通被ダメ×1.1")&&stageSrc.includes("鬼道：回復量×0.8"));
       check('C571〜C580 専用処理',Array.from({length:10},(_,i)=>`C${571+i}`).every(id=>STAGED_MULTI_IDS.has(id)&&stageSrc.includes(`case '${id}'`)),'10/10');
       check('C571〜C580 JPG登録',CARDS.slice(570,580).every(c=>c.image===`${c.id}.jpg`),'10/10');
@@ -16062,7 +16266,7 @@ window.NINE_NINE_CARDS = [{"id":"C001","name":"Mercedes-Benz W222","rarity":3,"r
       check('C655 ランダム手札1枚破棄・効果不発',stageSrc.includes("discardToHolderPile(foe,cid,'ブラック星座占い')")&&stageSrc.includes('カード効果は発動しない'));
       check('C656 3通常・C657 20通常・C658 条件付き8通常',stageSrc.includes("hit(3,'長谷川バスター')")&&stageSrc.includes("hit(20,'荼吉尼族最強　神の角　伝説の戦士')")&&stageSrc.includes("hit(8,'ってーな 離せよ ミンチにすんぞ')")&&eligiblePlayIds.toString().includes("id!=='C658'"));
       check('C659 同時8通常・自傷側に与ダメ倍率なし',stageSrc.includes('simultaneousDamage(side,8,foe,8')&&simultaneousDamage.toString().includes('ignoreOutgoing:sideA===selfSide')&&simultaneousDamage.toString().includes('sideA!==selfSide'));
-      check('C660 6回復後に捨て札へ送らず除外',stageSrc.includes("recover(6,'おいしいパンデモニウム')")&&stageSrc.includes("log('C660 パンデモニウムさんを除外した')")&&completeResolution.toString().includes('if (p.active===id)'));
+      check('C660 6回復後に捨て札へ送らず除外',stageSrc.includes("recover(6,'おいしいパンデモニウム')")&&stageSrc.includes("log('C660 パンデモニウムさんを除外した')")&&settleActiveCard.toString().includes('if(p.active!==id)return'));
       check('C661〜C670 専用処理・JPEG番号・指定レアリティ',Array.from({length:10},(_,i)=>`C${661+i}`).every(id=>STAGED_MULTI_IDS.has(id)&&stageSrc.includes(`case '${id}'`))&&CARDS.slice(660,670).every(c=>c.image===`${c.id}.jpeg`)&&JSON.stringify(CARDS.slice(660,670).map(c=>c.rarity))===JSON.stringify([3,3,3,3,3,3,3,2,3,4]),'10/10');
       check('C661 永続与ダメ1.2→1ドロー→ランダム1枚破棄',stageSrc.indexOf('団地育ちでもゲトるフェラーリ')<stageSrc.indexOf('悪そうな金持ち大体友達')&&stageSrc.indexOf('悪そうな金持ち大体友達')<stageSrc.indexOf('どんなプレイしたんや'));
       check('C662 8通常・C663 5通常後に相手手札を実体移動',stageSrc.includes("hit(8,'調子に乗るなよクソガキ')")&&stageSrc.includes("hit(5,'生命身体加害略取罪')")&&stageSrc.includes('op.hand[randInt(op.hand.length)]')&&stageSrc.includes('me.hand.push'));
@@ -16113,7 +16317,7 @@ window.NINE_NINE_CARDS = [{"id":"C001","name":"Mercedes-Benz W222","rarity":3,"r
       check('全カードのレアリティ表記整合',CARDS.every(c=>Number.isInteger(c.rarity)&&c.rarity>=1&&c.rarity<=5&&c.rarityText==='⭐'.repeat(c.rarity)),`${CARDS.length}/${CARDS.length}`);
       check('C311 個別サイコロ・追加使用',stageSrc.includes("case 'C311'")&&stageSrc.includes('rollStageDie(foe,id')&&stageSrc.includes('しっぷうづき：追加でカードを1枚使用'));
       check('C312 2回目自ターン開始まで80％軽減',stageSrc.includes('c312StartsRemaining:2')&&continueTurnStart.toString().includes('c312StartsRemaining--'));
-      check('C314/C316 処理後の移動先',completeResolution.toString().includes('returnActiveToHand')&&completeResolution.toString().includes('returnActiveToDeck'));
+      check('C314/C316 処理後の移動先',settleActiveCard.toString().includes('returnActiveToHand')&&settleActiveCard.toString().includes('returnActiveToDeck'));
       check('C315 使用時サイコロ分岐',selectStageBranch.toString().includes("case 'C315'")&&stageSrc.includes("case 'C315'"));
       check('C317 次自ターン終了まで被ダメ1.3・次相手ターン⭐3以下',stageSrc.includes("ルカナン：通常・貫通被ダメ×1.3")&&stageSrc.includes('expireAfterTurnEndSide:side,expireAfterOwnEnds:2')&&stageSrc.includes("'rarityCap','ふしぎなおどり：次ターン⭐3以下のみ',3"));
       check('C318/C319 反復安全装置',stageSrc.includes('ctx.c318Count<50')&&stageSrc.includes('ctx.c319Count<50'));
@@ -16154,7 +16358,7 @@ window.NINE_NINE_CARDS = [{"id":"C001","name":"Mercedes-Benz W222","rarity":3,"r
       check('C371〜C380 専用処理',Array.from({length:10},(_,i)=>`C${371+i}`).every(id=>STAGED_MULTI_IDS.has(id)&&stageSrc.includes(`case '${id}'`)),'10/10');
       check('C371〜C380 JPEG統一',CARDS.slice(370,380).every(c=>c.image===`${c.id}.jpeg`),'10/10');
       check('C371〜C380 指定レアリティ',JSON.stringify(CARDS.slice(370,380).map(c=>c.rarity))===JSON.stringify([1,3,2,3,2,5,3,4,2,2])&&CARDS.slice(370,380).every(c=>c.rarityText==='⭐'.repeat(c.rarity)),'1・3・2・3・2・5・3・4・2・2');
-      check('C374 星だけで指定・条件外は効果無効',stageSrc.includes("case 'C374'")&&processC374Ara.toString().includes("'⭐'.repeat")&&playCard.toString().includes('forcedByAra&&!araConditionMet'));
+      check('C374 星だけで指定・条件外は効果無効',stageSrc.includes("case 'C374'")&&processC374Ara.toString().includes("'⭐'.repeat")&&resolvePlayedCardEffects.toString().includes('forcedByAra&&!araConditionMet'));
       check('C375 5・6まで再帰反復',stageSrc.includes("case 'C375'")&&stageSrc.includes('ctx.c375Loops<100')&&stageSrc.includes("runEffectIndexSequence(side,id,[0,1]"));
       check('C376 任命・反転ライフ・回復1.8倍',stageSrc.includes("case 'C376'")&&stageSrc.includes('me.max-me.life')&&stageSrc.includes("'お祈り：回復量×1.8',1.8"));
       check('C380 ドローなし・使用不可',stageSrc.includes("case 'C380'")&&drawAndEnterPlay.toString().includes('noDrawImmobileTurns'));
@@ -16202,7 +16406,7 @@ window.NINE_NINE_CARDS = [{"id":"C001","name":"Mercedes-Benz W222","rarity":3,"r
       check('C426 再発動安全上限',stageSrc.includes('ctx.c426Loops<100')&&stageSrc.includes("runEffectIndexSequence(side,id,[0,1]"));
       check('C381/C390 相手ターン開始時2ダメージ',stageSrc.includes("'startTurnDamage','俺を倒したい？：ターン開始時2ダメージ'")&&stageSrc.includes("'startTurnDamage','ボエボエ：ターン開始時2ダメージ'")&&continueTurnStart.toString().includes("['startTurnDamage','startTurnPiercingDamage'].includes(e.kind)"));
       check('C382 サイコロ3分岐・上限超過調整',selectStageBranch.toString().includes("case 'C382'")&&stageSrc.includes("case 'C382'")&&stageSrc.includes("lifeSet(foe,op.max,'イヤイヤ期：上限超過分を調整')"));
-      check('C383 ⭐5発動前割込・60％・除外',playCard.toString().includes("kind==='c383Contract'")&&playCard.toString().includes('game[side].max*.6')&&playCard.toString().includes('queueExclusionFx([id]')&&stageSrc.includes("case 'C383'"));
+      check('C383 ⭐5発動前割込・60％・除外',resolvePlayedCardEffects.toString().includes("kind==='c383Contract'")&&resolvePlayedCardEffects.toString().includes('game[side].max*.6')&&resolvePlayedCardEffects.toString().includes('queueExclusionFx([id]')&&stageSrc.includes("case 'C383'"));
       check('C384 ランダム2枚奪取・2個合計回数攻撃',stageSrc.includes("case 'C384'")&&stageSrc.includes('ids.length<2')&&stageSrc.includes('rollStageTwoDice(side,id')&&stageSrc.includes('ゴムゴムの銃乱打（ガトリング） ${i+1}/${sum}'));
       check('C385 バフデバフ全解除・実ダメージ直接復元',stageSrc.includes("case 'C385'")&&stageSrc.includes('me.effects=[]')&&stageSrc.includes('me.lastTurnDamageTaken')&&stageSrc.includes("lifeSet(side,Math.min(me.max"));
       check('C386 両者受ダメ×1.4・上限超過調整',stageSrc.includes("case 'C386'")&&stageSrc.match(/'ガイガイ音頭：受ダメ×1\.4'/g)?.length===2&&stageSrc.includes("lifeSet(foe,op.max,'レスバ：上限超過分を調整')"));
@@ -17073,7 +17277,7 @@ window.NINE_NINE_CARDS = [{"id":"C001","name":"Mercedes-Benz W222","rarity":3,"r
     appId:"1:252183746828:web:bce5d342c339d2b5805129"
   };
   const app=initializeApp(firebaseConfig),auth=getAuth(app),db=getDatabase(app);
-  const APP_VERSION=String(window.NINE_NINE_APP_VERSION||'2.07');
+  const APP_VERSION=String(window.NINE_NINE_APP_VERSION||'2.08');
   const SESSION_KEY='nine_nine_online_session_v1';
   let user=null,role=null,code=null,playerName='プレイヤー',roomUnsub=null,stateUnsub=null,actionUnsub=null,noticeUnsub=null,fxUnsub=null;
   let guestSeen=false,peerConnected=false,lastStateSeq=0,lastActionSeen=0,lastNoticeSeen=0,lastFxSeen=0,stateSeq=0,fxSeq=0,fxChain=Promise.resolve();
